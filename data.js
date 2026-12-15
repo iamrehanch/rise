@@ -28,7 +28,7 @@ const LAB = {
     { value: "7", label: "h-index" },
     { value: "5", label: "Journals served (editorial)" },
   ],
-  statsNote: "Citation metrics from Prof. Akram’s CV — see Google Scholar for live counts.",
+  statsNote: "For live citation counts see Google Scholar.",
 };
 
 const PI = {
