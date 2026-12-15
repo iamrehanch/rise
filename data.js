@@ -40,7 +40,7 @@ const PI = {
   links: {
     scholar: "https://scholar.google.com/citations?hl=en&user=Ljy-ciUAAAAJ",
     orcid: "https://orcid.org/0000-0003-3089-7210",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/rehan-akram-phd-28765a86/",
   },
   bio:
     "Prof. Rehan Akram is an Assistant Professor in the Department of Mechanical, Robotics and Energy Engineering at Dongguk University, where he leads the RISE Lab. He received his Ph.D. in Electronics and Electrical Engineering from Dongguk University in 2026, with a thesis on deep learning frameworks for agricultural image analysis under challenging field conditions. His research spans robotic prognostics and health management, deep-learning-based anomaly detection and fault diagnosis for industrial robots, multisensor fusion and edge AI, and computer vision for agriculture and medicine. He designs custom networks built on attention, hierarchical feature fusion, fractal-dimension analysis and knowledge distillation that remain accurate with small training sets. Before joining Dongguk, he taught computer science in Rawalpindi, Pakistan, and worked as a research assistant at NASIR Labs, FUUAST. He has published 10 journal articles in venues including Engineering Applications of Artificial Intelligence and Expert Systems with Applications.",
@@ -64,7 +64,7 @@ const PI = {
     { degree: "B.Ed., Educational Technology and Evaluation", school: "Allama Iqbal Open University, Islamabad, Pakistan", year: "2019 – 2020" },
   ],
   experience: [
-    { position: "Assistant Professor", place: "Dongguk University, Seoul, Korea", year: "2026.09 – Present" },
+    { position: "Assistant Professor", place: "Department of Mechanical, Robotics and Energy Engineering, Dongguk University, Seoul, Korea", year: "2026.09 – Present" },
     { position: "Research Assistant", place: "Dongguk University, Seoul, Korea", year: "2022 – 2026" },
     { position: "Lecturer", place: "Rawalpindi Women University, Rawalpindi, Pakistan", year: "2022" },
     { position: "Lecturer", place: "Govt. Graduate College Satellite Town, Rawalpindi, Pakistan", year: "2019 – 2022" },
