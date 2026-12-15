@@ -34,7 +34,7 @@ const LAB = {
 const PI = {
   name: "Rehan Akram",
   degree: "Department of Mechanical, Robotics and Energy Engineering",
-  title: "Assistant Professor",
+  title: "Professor",
   role: "Principal Investigator, RISE Lab",
   photo: "rehan-akram.jpg",
   links: {
@@ -43,7 +43,7 @@ const PI = {
     linkedin: "https://www.linkedin.com/in/rehan-akram-phd-28765a86/",
   },
   bio:
-    "Prof. Rehan Akram is an Assistant Professor in the Department of Mechanical, Robotics and Energy Engineering at Dongguk University, where he leads the RISE Lab. He received his Ph.D. in Electronics and Electrical Engineering from Dongguk University in 2026, with a thesis on deep learning frameworks for agricultural image analysis under challenging field conditions. His research spans robotic prognostics and health management, deep-learning-based anomaly detection and fault diagnosis for industrial robots, multisensor fusion and edge AI, and computer vision for agriculture and medicine. He designs custom networks built on attention, hierarchical feature fusion, fractal-dimension analysis and knowledge distillation that remain accurate with small training sets. Before joining Dongguk, he taught computer science in Rawalpindi, Pakistan, and worked as a research assistant at NASIR Labs, FUUAST. He has published 10 journal articles in venues including Engineering Applications of Artificial Intelligence and Expert Systems with Applications.",
+    "Prof. Rehan Akram is a Professor in the Department of Mechanical, Robotics and Energy Engineering at Dongguk University, where he leads the RISE Lab. He received his Ph.D. in Electronics and Electrical Engineering from Dongguk University in 2026, with a thesis on deep learning frameworks for agricultural image analysis under challenging field conditions. His research spans robotic prognostics and health management, deep-learning-based anomaly detection and fault diagnosis for industrial robots, multisensor fusion and edge AI, and computer vision for agriculture and medicine. He designs custom networks built on attention, hierarchical feature fusion, fractal-dimension analysis and knowledge distillation that remain accurate with small training sets. Before joining Dongguk, he taught computer science in Rawalpindi, Pakistan, and worked as a research assistant at NASIR Labs, FUUAST. He has published 10 journal articles in venues including Engineering Applications of Artificial Intelligence and Expert Systems with Applications.",
   interests: [
     "Robotic prognostics & health management (PHM)",
     "Anomaly detection & fault diagnosis in industrial robots",
@@ -64,7 +64,7 @@ const PI = {
     { degree: "B.Ed., Educational Technology and Evaluation", school: "Allama Iqbal Open University, Islamabad, Pakistan", year: "2019 – 2020" },
   ],
   experience: [
-    { position: "Assistant Professor", place: "Department of Mechanical, Robotics and Energy Engineering, Dongguk University, Seoul, Korea", year: "2026.09 – Present" },
+    { position: "Professor", place: "Department of Mechanical, Robotics and Energy Engineering, Dongguk University, Seoul, Korea", year: "2026.09 – Present" },
     { position: "Research Assistant", place: "Dongguk University, Seoul, Korea", year: "2022 – 2026" },
     { position: "Lecturer", place: "Rawalpindi Women University, Rawalpindi, Pakistan", year: "2022" },
     { position: "Lecturer", place: "Govt. Graduate College Satellite Town, Rawalpindi, Pakistan", year: "2019 – 2022" },
@@ -212,7 +212,7 @@ const PUBLICATIONS = [
 
 /* News / Notice — newest first. date: "YYYY.MM" or "YYYY". tag: Lab | Paper | Talk | Award */
 const NEWS = [
-  { date: "2026.09", tag: "Lab", text: "Prof. Rehan Akram joins Dongguk University as Assistant Professor and launches the RISE Lab, focusing on robotic PHM and computer vision." },
+  { date: "2026.09", tag: "Lab", text: "Prof. Rehan Akram joins Dongguk University as Professor and launches the RISE Lab, focusing on robotic PHM and computer vision." },
   { date: "2026", tag: "Paper", text: "UAV-based weed segmentation from multispectral imagery in an edge computing environment published in <em>Expert Systems with Applications</em> (IF 7.5)." },
   { date: "2026", tag: "Lab", text: "Rehan Akram receives his Ph.D. in Electronics and Electrical Engineering from Dongguk University." },
   { date: "2025.12", tag: "Talk", text: "KD-PointNest4 — knowledge distillation for tomato disease classification with real and DALL-E 3 synthetic images — presented at FIT’25, Islamabad." },
