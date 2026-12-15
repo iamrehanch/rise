@@ -33,7 +33,7 @@ const LAB = {
 
 const PI = {
   name: "Rehan Akram",
-  degree: "Ph.D., Electronics and Electrical Engineering",
+  degree: "Department of Mechanical, Robotics and Energy Engineering",
   title: "Assistant Professor",
   role: "Principal Investigator, RISE Lab",
   photo: "rehan-akram.jpg",
